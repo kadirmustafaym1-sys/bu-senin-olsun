@@ -19,3 +19,5 @@ npm run dev
 
 GitHub Pages üzerinde `/bu-senin-olsun/` alt yoluyla yayınlanır. `main` dalına push, GitHub Actions ile otomatik build + deploy başlatır.
 
+
+Son yayın: 2026-12-18
