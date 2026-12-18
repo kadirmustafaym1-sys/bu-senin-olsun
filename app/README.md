@@ -2,6 +2,8 @@
 
 Kayseri merkezli, hazine avı odaklı şehir oyunu + marka aktivasyonu fikrinin **çalışan yüksek çözünürlüklü ön yüz prototipi**.
 
+**Canlı:** https://kadirmustafaym1-sys.github.io/bu-senin-olsun/
+
 > Bu bir front-end prototiptir. Gerçek ödeme, gerçek kullanıcı hesapları, gerçek QR güvenliği ve marka entegrasyonları için arka uç (backend) gerekir. Demo verileri `src/data/mock.ts` içindedir.
 
 ## Çalıştırma
@@ -13,6 +15,14 @@ npm run dev
 ```
 
 Aç: **http://localhost:5173**
+
+## Yayınlama
+
+- GitHub Pages: `https://kadirmustafaym1-sys.github.io/bu-senin-olsun/`
+- Alt yol: `/bu-senin-olsun/` (`VITE_BASE_PATH=/bu-senin-olsun/ npm run build`)
+- SPA geri dönüşü: build sonrası `dist/index.html` → `dist/404.html`
+- Otomatik deploy: `main` dalına push → GitHub Actions (`.github/workflows/deploy.yml`)
+- Görseller `images/...` göreli yoluyla çalışır; `<base href>` Vite `base` değerinden gelir.
 
 ## Ekranlar
 
