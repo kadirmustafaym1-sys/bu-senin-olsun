@@ -21,7 +21,7 @@ Aç: **http://localhost:5173**
 - GitHub Pages: `https://kadirmustafaym1-sys.github.io/bu-senin-olsun/`
 - Alt yol: `/bu-senin-olsun/` (`VITE_BASE_PATH=/bu-senin-olsun/ npm run build`)
 - SPA geri dönüşü: build sonrası `dist/index.html` → `dist/404.html`
-- Otomatik deploy: `main` dalına push → GitHub Actions (`.github/workflows/deploy.yml`)
+- Deploy: `main` dalına push veya manuel `gh workflow run deploy.yml -R kadirmustafaym1-sys/bu-senin-olsun --ref main` → GitHub Actions (`.github/workflows/deploy.yml`)
 - Görseller `images/...` göreli yoluyla çalışır; `<base href>` Vite `base` değerinden gelir.
 
 ## Ekranlar
