@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://buseninolsun.app/sitemap.xml
+Sitemap: https://kadirmustafaym1-sys.github.io/bu-senin-olsun/sitemap.xml

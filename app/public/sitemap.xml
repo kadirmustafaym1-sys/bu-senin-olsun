@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://buseninolsun.app/</loc></url>
-  <url><loc>https://buseninolsun.app/app</loc></url>
-  <url><loc>https://buseninolsun.app/app/harita</loc></url>
-  <url><loc>https://buseninolsun.app/app/gorevler</loc></url>
-  <url><loc>https://buseninolsun.app/app/kampanya</loc></url>
-  <url><loc>https://buseninolsun.app/app/oduller</loc></url>
-  <url><loc>https://buseninolsun.app/app/liderlik</loc></url>
-  <url><loc>https://buseninolsun.app/yasal</loc></url>
-  <url><loc>https://buseninolsun.app/isletme</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/harita</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/hazine</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/hazine/burunguz</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/hazine/hunat</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/hazine/talas</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/hazine/gesi</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/gorevler</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/kampanya</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/oduller</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/app/liderlik</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/yasal</loc></url>
+  <url><loc>https://kadirmustafaym1-sys.github.io/bu-senin-olsun/isletme</loc></url>
 </urlset>
